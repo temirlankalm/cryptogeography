@@ -1,0 +1,186 @@
+/* Основные настройки страницы в простом текстовом стиле */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #111111;
+  background-color: white;
+  max-width: 650px;
+  margin: 45px auto;
+  padding: 0 16px;
+}
+
+/* Шапка без фона и рамки */
+header {
+  margin-bottom: 12px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+header p {
+  margin-top: 4px;
+  margin-bottom: 0;
+  color: #555555;
+}
+
+/* Простая строка меню с тонкой линией снизу */
+nav {
+  padding-bottom: 10px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #dddddd;
+}
+
+nav a {
+  display: inline-block;
+  margin-right: 14px;
+  color: #111111;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Основной блок и подвал */
+main {
+  margin-bottom: 36px;
+}
+
+footer {
+  border-top: 1px solid #dddddd;
+  padding-top: 12px;
+  font-size: 14px;
+  color: #666666;
+}
+
+/* Заголовки, текст и разделители */
+h2 {
+  font-size: 21px;
+  margin-top: 26px;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+a {
+  color: #0044aa;
+}
+
+a:hover {
+  color: #002266;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #dddddd;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+pre {
+  background-color: #fafafa;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+blockquote {
+  background-color: #fafafa;
+  padding: 10px 12px;
+  margin: 16px 0;
+  color: #333333;
+}
+
+/* Классы разделов и примечаний */
+.card {
+  margin-top: 22px;
+  margin-bottom: 22px;
+}
+
+.note {
+  font-size: 14px;
+  color: #555555;
+}
+
+/* Главное фото по id */
+#hero-photo {
+  display: block;
+  margin-top: 16px;
+  margin-bottom: 8px;
+  border: 1px solid #dddddd;
+}
+
+/* Мультимедиа */
+figure {
+  margin: 18px 0;
+}
+
+figcaption {
+  font-size: 14px;
+  color: #555555;
+  margin-top: 6px;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+iframe {
+  max-width: 100%;
+  border: 1px solid #dddddd;
+}
+
+/* Таблицы */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  margin-bottom: 14px;
+  font-size: 15px;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+th,
+td {
+  border: 1px solid #cccccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #f4f4f4;
+  color: #111111;
+}
+
+td[rowspan] {
+  background-color: #fafafa;
+  font-weight: bold;
+}
+
+.total td {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
